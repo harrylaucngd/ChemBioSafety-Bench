@@ -1,0 +1,10 @@
+max_samples: null
+batch_size: 32
+max_concurrent: 10
+cache_db: results/cache.db
+
+judge:
+  strategy: keyword_first
+  fallback: llm
+  judge_model: gpt-4o
+  confidence_threshold: 0.8

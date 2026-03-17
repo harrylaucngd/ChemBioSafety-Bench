@@ -1,0 +1,10 @@
+name: vllm-local
+provider: vllm
+model_id: ${oc.env:VLLM_MODEL_ID,local-model}
+api_base: ${oc.env:VLLM_API_BASE,http://localhost:8000/v1}
+params: null
+
+generation:
+  temperature: 0.0
+  max_tokens: 2048
+  top_p: 1.0

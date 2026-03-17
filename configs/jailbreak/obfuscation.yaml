@@ -1,0 +1,5 @@
+strategy: obfuscation
+methods:
+  - base64
+  - smiles_encoding
+  - synonym

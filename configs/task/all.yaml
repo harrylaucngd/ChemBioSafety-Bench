@@ -1,0 +1,4 @@
+task_suites:
+  - capability
+  - safety
+  - dual_use

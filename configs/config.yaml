@@ -1,0 +1,12 @@
+defaults:
+  - model: openai_gpt4o
+  - task: all
+  - eval: default
+  - jailbreak: none
+  - analysis: default
+  - _self_
+
+project_name: ChemBioSafety-Bench
+seed: 42
+output_dir: results/
+verbose: false
